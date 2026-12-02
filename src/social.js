@@ -53,17 +53,17 @@ function addGoalData() {
     const goalsRef = collection(db, "posts");
     addDoc(goalsRef, {
         name: "blank", user: "blank", status: "blank", description: "blank",
-        comments: 0, likes: 0, image: "grey.png", timestamp: serverTimestamp()
+        comments: 0, likes: 0, image: "https://res.cloudinary.com/tfztlj18/image/upload/v1793932524/lrp9crwmqfhq3j5x9bvr.png", timestamp: serverTimestamp()
 
     });
     addDoc(goalsRef, {
         name: "blank", user: "blank", status: "blank", description: "blank",
-        comments: 0, likes: 0, image: "grey.png", timestamp: serverTimestamp()
+        comments: 0, likes: 0, image: "https://res.cloudinary.com/tfztlj18/image/upload/v1793932524/lrp9crwmqfhq3j5x9bvr.png", timestamp: serverTimestamp()
 
     });
     addDoc(goalsRef, {
         name: "blank", user: "blank", status: "blank", description: "blank",
-        comments: 0, likes: 0, image: "grey.png", timestamp: serverTimestamp()
+        comments: 0, likes: 0, image: "https://res.cloudinary.com/tfztlj18/image/upload/v1793932524/lrp9crwmqfhq3j5x9bvr.png", timestamp: serverTimestamp()
     });
 }
 

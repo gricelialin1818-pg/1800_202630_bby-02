@@ -1,66 +1,90 @@
-# Elmo Hikes
+GoalGetter
 
 ## Overview
 
-Elmo Hikes is a client-side JavaScript web application that helps users discover and explore hiking trails. The app displays a curated list of hike trails, each with details such as name, location, difficulty, and an image. Users can browse the list and mark their favorite trails for easy access later.
+Theme: Older and Wiser
 
-Developed for the COMP 1800 course, this project applies User-Centred Design practices and agile project management, and demonstrates integration with Firebase backend services for storing user favorites.
+GoalGetter is a web based app aimed at helping youths complete academic goals. The team believes that getting older is not something we can choose but how we get older, how we move towards each goal, and how we improve is. 
+
+
+Our early research found that younger people didn't necessarily have trouble setting goals or coming up with ways to do them. Instead, they faced difficulty remaining consistent. We sought a solution and found that goal completion significantly increased from two factors, reward and accountability. To reflect this, GoalGetter was designed with an Achieve-Reward-Share model. Goals are created in the main page, rewards and reminders are created in each goal's details, and a goal can be posted in the social page for the broader community to support.
 
 ---
 
 ## Features
 
-- Browse a list of curated hiking trails with images and details
-- Mark and unmark trails as favorites
-- View a personalized list of favorite hikes
-- Responsive design for desktop and mobile
+- Create goals on the main page
+- Edit goal details including name, description, steps, deadline, and reward
+- Delete goals
+- Check off goal steps as you complete them
+- Convert a completed goal to stay within achievements page
+- Post goals or create a brand new post from scratch
+- Add post details including name, description, text, and privacy
+- View personal posts
+- Delete personal posts
+- Like a post
+- Comment on a post
 
 ---
 
-## Technologies Used
+## TECH STACK
 
-- **Frontend**: HTML, CSS, JavaScript
-- **Build Tool**: [Vite](https://vitejs.dev/)
-- **Backend**: Firebase for hosting
+- **Frontend**: Bootstrap, SweetAlert2, Cloudinary, HTML, JavaScript, CSS
+- **Backend**: Firebase hosting
 - **Database**: Firestore
+- **Build Tools**: npm, Vite
 
 ---
 
-## Usage
+## SETUP INSTRUCTIONS
 
-To run the application locally:
+1. **Clone** the repository
+2. **Install dependencies** by running `npm install` in the project root directory
+3. **Start the development server** by running the command: `npm run dev`
+4. Open your browser and visit the local address shown in your terminal (usually `http://localhost:5173` or similar).
 
-1.  **Clone** the repository.
-2.  **Install dependencies** by running `npm install` in the project root directory.
-3.  **Start the development server** by running the command: `npm run dev`.
-4.  Open your browser and visit the local address shown in your terminal (usually `http://localhost:5173` or similar).
-
-Once the application is running:
-
-1.  Browse the list of hiking trails displayed on the main page.
-2.  Click the heart icon (or similar) to mark a trail as a favorite.
-3.  View your favorite hikes in the favorites section.
+Once the application is running: 
+1. Login or sign up
+2. Go to main page (bottom left on nav) and create a goal (middle on nav)
+3. Fill the details for a goal
+4. Go back to main page, click details of goal, and check off on steps (a goal with all checks is sent to the achievements page accessible through the hamburger)
+5. Click the trash icon on the goal. Cancel the deletion
+6. Go to the social page (bottom right on nav) 
+7. Post a goal. Choose whether to make a post based off your previously created goal or make one from scratch
+8. Fill post details
+9. Like your post
+10. Comment on a post
 
 ---
 
-## Project Structure
-
+## PROJECT STRUCTURE
 ```
-elmo-hikes/
+1800_202630_bby-02/
+├── dist/
+     └── assets/
+     └── images/
+     └── index.html
+├── fonts/
+├── node_modules/
 ├── src/
-│   ├── main.js
+     └── components/
+     └── main.js
+     └── social.js
+     └── all the other js files
 ├── styles/
 │   └── style.css
-├── public/
 ├── images/
-├── index.html
+├── main-goals-listed.html
+├── social.html
 ├── package.json
 ├── README.md
-```
+├── vite.config.js
+├── all the other html files
 
+```
 ---
 
-## Contributors
+## CONTRIBUTORS
 
 - **Keelie!** - BCIT CST Student with a passion for music, both playing and listening to it.
 
@@ -70,33 +94,24 @@ elmo-hikes/
 
 - **Hajin Jung** - BCIT CST Student who enjoys programming, and learning new technologies.
 
+## Acknowledgements
+- Images are for demonstration and testing purposes only.
+- Code snippets were adapted from resources such as [BCIT COMP 1800 Demos], [Bootstrap] (https://getbootstrap.com/), SweetAlert2 (https://sweetalert2.github.io/), and [MDN WebDocs] (https://developer.mozilla.org/).
+- Icons sourced from [BootstrapIcons] (https://icons.getbootstrap.com/), images sourced from [Unsplash](https://unsplash.com/), and fonts sourced from [Google Fonts] (https://fonts.google.com/).
 
-
-## Acknowledgments
-
-- Trail data and images are for demonstration purposes only.
-- Code snippets were adapted from resources such as [Stack Overflow](https://stackoverflow.com/) and [MDN Web Docs](https://developer.mozilla.org/).
-- Icons sourced from [FontAwesome](https://fontawesome.com/) and images from [Unsplash](https://unsplash.com/).
-
----
 
 ## Limitations and Future Work
 
 ### Limitations
-
-- Limited trail details (e.g., no live trail conditions).
-- Accessibility features can be further improved.
+- No search/filter option
+- No notifications enabled
+- profile, settings, and help are non functional
+- No adding people feature
 
 ### Future Work
-
-- Implement map view and trailhead directions.
-- Add filtering and sorting options (e.g., by difficulty, distance).
-- Create a dark mode for better usability in low-light conditions.
-
----
-
-## License
-
-This project is licensed under the MIT License. See the LICENSE file for details.
-
-
+- Add option to search by goal/post name and description
+- Add notifications for due dates
+- Allow user to personalize their profile
+- Create FAQ help page
+- Allow user to add other users as goal buddies or friends
+- Create auto-update feature, so that a post linked to a created goal can auto update when a step is finished
