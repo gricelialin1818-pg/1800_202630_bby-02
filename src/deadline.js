@@ -62,6 +62,7 @@ async function loadDeadlineSettings() {
 
 if (editGoalId) loadDeadlineSettings();
 
+// listen for when a user clicks one of the deadline buttons
 saveButton.addEventListener("click", async function (event) {
   event.preventDefault();
 
@@ -70,12 +71,12 @@ saveButton.addEventListener("click", async function (event) {
   const time = timeInput.value;
   const reminder = reminderInput.value;
 
-  if (!goalId) {
+  if (!goalId) {//guard against no selected goal, which should never happen but just in case
     alert("Please select a goal first.");
     return;
   }
 
-  if (!startDate || !endDate || !time) {
+  if (!startDate || !endDate || !time) { //guard against no selected date and time 
     alert("Please select a date and time.");
     return;
   }
@@ -99,12 +100,12 @@ saveButton.addEventListener("click", async function (event) {
     return;
   }
 
-  if (start_date < current_date) {
+  if (start_date < current_date) { //guard against past start date
     alert("Invalid start date");
     return;
   }
 
-  if (Number.isNaN(deadline.getTime()) || Number.isNaN(start_date.getTime())) {
+  if (Number.isNaN(deadline.getTime()) || Number.isNaN(start_date.getTime())) { //guard against invalid date inputs
     alert("Please enter a valid date and time.");
     return;
   }

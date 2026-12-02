@@ -16,7 +16,6 @@ document.body.style.fontFamily = 'Inter-Main-Font'
 
 
 
-
 async function displayCompletedGoal() {
     if (!window.location.pathname.includes('achievements.html')) {
         return; // Exit early if we are not on the correct page

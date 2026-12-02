@@ -145,7 +145,7 @@ async function collectGoalData() {
 
 }
 
-
+// listen for if save goal button is clicked, then run the collectGoalData function
 const submitButton = document.getElementById("save-goal");
 if (submitButton) {
     submitButton.addEventListener("click", () => {
