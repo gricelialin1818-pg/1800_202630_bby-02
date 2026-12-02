@@ -74,6 +74,7 @@ function displayGoalDetails(getGoal) {
         ? calculateStepDeadlines(start, end, getGoalSteps.length)
         : [];
 
+    // fill in the details from the data grabbed by firebase and display it on the page. If any of the data is missing, display a default value instead.
     document.getElementById("goalName").textContent = getGoalName || "Untitled goal";
     document.getElementById("goalDescription").textContent = getGoalDescription || "";
     document.getElementById("goalStartDate").textContent = formatDate(getGoalStartDate);

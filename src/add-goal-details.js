@@ -12,7 +12,7 @@ document.body.style.fontFamily = 'Inter-Main-Font'
 const stepsContainer = document.getElementById("steps-container");
 const addStepButton = document.getElementById("add-step-button");
 
-
+// Add a step when user clicks the add step button, and remove a step when the user clicks the remove button
 function updateStepLabels() {
   const stepEntries = stepsContainer.querySelectorAll(".goal-step-entry");
 
@@ -32,6 +32,7 @@ function updateStepLabels() {
 
 updateStepLabels();
 
+// Listen for if add step button is clicked
 addStepButton.addEventListener("click", () => {
   const stepEntry = document.createElement("div");
   stepEntry.className = "goal-step-entry mb-3";
@@ -51,9 +52,10 @@ addStepButton.addEventListener("click", () => {
 
   stepsContainer.appendChild(stepEntry);
   updateStepLabels();
-  stepEntry.querySelector("input").focus();
+  stepEntry.querySelector("input").focus(); // Bring user focus to the new input field
 });
 
+// remove a step if the remove button is clicked
 stepsContainer.addEventListener("click", (event) => {
   const removeButton = event.target.closest(".remove-step");
 
