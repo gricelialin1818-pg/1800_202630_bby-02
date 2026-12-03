@@ -164,7 +164,6 @@ function setupTrash(card, userID, goalID) {
 
     // When trash is clicked, confirm, delete, then reload page
     trash.addEventListener("click", async function () {
-        console.log(goalID);
         //Send confirmation message
         const result = await Swal.fire({
             title: "Are you sure?",

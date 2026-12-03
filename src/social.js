@@ -68,7 +68,7 @@ function addGoalData() {
 }
 
 
-//seeding goals if we don't have any in the firebase. Used in early stages
+//seeding goals if we don't have any in the firebase. Used in early stages of the project to make sure we have some data to work with.
 async function seedGoals() {
     if (!window.location.pathname.includes('social.html')) {
         return; // Exit early if we are not on the correct page
@@ -79,8 +79,6 @@ async function seedGoals() {
 
     if (querySnapshot.empty) {
         addGoalData();
-    } else {
-        console.log("Goal posts collection already contains data. Skipping seed.");
     }
 }
 

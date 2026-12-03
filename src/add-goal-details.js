@@ -81,7 +81,6 @@ stepsContainer.addEventListener("click", (event) => {
 function collectGoalSteps() {
 
   onAuthReady(async function (user) {
-    console.log(user.uid)
     if (user) { //used onauthready to access user id
       const goalSteps = [];
       const stepInputs = document.querySelectorAll(".goal-step-input");
@@ -92,12 +91,8 @@ function collectGoalSteps() {
       });
 
       const goalID = sessionStorage.getItem("newGoalId"); //getting the most recently created goalID from the session storage
-      console.log(goalID);
-
 
       const dbRef = doc(db, "users", user.uid, "goals", goalID); //the location of where all our goal fields are being stored
-      console.log(goalID);
-
 
       //creates a bool array
 

@@ -14,7 +14,6 @@ const goalId = sessionStorage.getItem("currentPostId");
 const postImage = sessionStorage.getItem("currentPostImage");
 const postName = sessionStorage.getItem("currentPostName");
 const postDescription = sessionStorage.getItem("currentPostDescription");
-console.log("Current Post ID:", goalId);
 
 
 //APPLY FONT TO THE WHOLE {body}
